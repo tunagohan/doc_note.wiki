@@ -10,3 +10,7 @@
 
 - [コーディングルールについて](https://github.com/tunagohan/doc_note/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
   - [バックエンドコーディング規約](https://github.com/tunagohan/doc_note/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E3%83%90%E3%83%83%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89%E5%81%B4%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84)
+
+- [各種ヒント]
+  - [Rails Tips](https://github.com/tunagohan/doc_note/wiki/Rails-Tips)
+  - [コマンド Tips](https://github.com/tunagohan/doc_note/wiki/%E5%90%84%E7%A8%AE%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89Tips%E7%AD%89)
