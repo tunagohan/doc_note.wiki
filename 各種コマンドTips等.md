@@ -63,13 +63,13 @@ $ docker-compose run --rm app bundle exec rails g scaffold モデル名 カラ�
 ### ルーティングの確認
 
 ```
-$ docker-compose run --rm app bundle exec rake routes
+$ docker-compose run --rm app rake routes
 ```
 
 ### DB Create/Migrate
 
 ```
-$ docker-compose run --rm app bundle exec rake db:create db:migrate
+$ docker-compose run --rm app rake db:create db:migrate
 ```
 
 ### Gemを更新したら
@@ -78,23 +78,33 @@ $ docker-compose run --rm app bundle exec rake db:create db:migrate
 $ docker-compose run --rm app bundle install
 ```
 
+一連の流れとして以下をやっておくといい
+
+```
+docker-compose stop
+docker-compose run --rm app bundle install
+docker-compose build
+docker-compose up -d
+docker-compose run --rm app rake db:create db:migrate:reset db:seed
+```
+
 ## RSpec系
 
 ### テストの作成
 
 ```
-$ docker-compose run --rm app bundle exec rails g rspec:controller コントローラ名
-$ docker-compose run --rm app bundle exec rails g rspec:model モデル名
+$ docker-compose run --rm app rails g rspec:controller コントローラ名
+$ docker-compose run --rm app rails g rspec:model モデル名
 ```
 
 ### テスト実行
 
 ```
 # 全実行
-$ docker-compose run --rm app bundle exec rake rspec
+$ docker-compose run --rm app rake rspec
 
 # 指定実行
-$ docker-compose run --rm app bundle exec rake rspec spec/controllers/user_controller_spec.rb
+$ docker-compose run --rm app rake rspec spec/controllers/user_controller_spec.rb
 ```
 
 ## MySQL系
